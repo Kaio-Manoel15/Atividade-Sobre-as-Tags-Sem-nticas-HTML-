@@ -65,5 +65,41 @@ nav a {
 
 nav a:hover {
   		background-color: #ffd700; 
-  		color: black;              
+  		color: black;
+
+}
+
+main aside ol {
+		background-color: #030f7cf1;
+		margin: 5%;
+		font-size: large;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		border-radius: 20px;
+}
+
+main aside li {
+		color: rgba(99, 98, 98, 0.637);
+		justify-content: center;
+
+}
+
+main aside table {
+		justify-content: center;
+		background-color: #f2f54b;
+		color:rgb(33, 15, 197);
+		margin: 50px auto;
+
+}
+
+footer {
+		background-color: #50044cf1;
+		margin: 50px auto;
+		padding: 20px;
+		width: 50%;
+
+}
+
+.centro {
+		text-align: center;
+		font-size: 160%;
 }
